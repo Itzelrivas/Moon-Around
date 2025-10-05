@@ -1,0 +1,249 @@
+.header {
+  background-color: #1e5175;
+  padding: 0%;
+}
+.header .header__logo img {
+  width: 100%;
+  padding: 15%;
+}
+
+.menu {
+    background-color: rgb(0, 0, 0);
+    padding: 0%;
+  }
+  .menu .menu__lista ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 0%;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+  }
+  .menu .menu__lista ul li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0.2%;
+  }
+  .menu .menu__lista ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 130%;
+    font-family: "Teacher";
+  }
+  
+  .menu__lista ul li a:hover {
+    font-size: 155%;
+    font-family: "Teacher";
+    transition: 0.5s all;
+    font-weight: bolder;
+  }
+
+  .banner_Inicio{
+    width: 100%;
+  }
+
+  /*Fonts*/
+  @font-face {
+    font-family: "Social";
+    src: url(../fonts/Social\ Confident.otf);
+  }
+
+  @font-face {
+    font-family: "Letters";
+    src: url(../fonts/Letters\ for\ Learners.ttf);
+  }
+
+  @font-face {
+    font-family: "Teacher";
+    src: url(../fonts/TeachersStudent-Regular.ttf);
+  }
+
+  @font-face {
+    font-family: "Wonderly";
+    src: url(../fonts/Wonderly.otf);
+  }
+
+  @font-face {
+    font-family: "Happy";
+    src: url(../fonts/Happy\ Cube.ttf);
+  }
+
+  @font-face {
+    font-family: "Simple";
+    src: url(../fonts/Simple\ Michael.otf);
+  }
+/**/
+
+
+/*Footer*/
+.footer__autor {
+  background-image: radial-gradient(circle, #7fd0d2, #1e5175);
+}
+.footer__autor p {
+  display: flex;
+  justify-content: center;
+  font-family: "Happy";
+  color: white;
+  font-size: 130%;
+  padding: 0.3% 0.3%;
+  margin: 0%;
+}
+
+.footer__rs {
+  margin-top: 10%;
+}
+
+.pfini p {
+    font-family: "Social";
+    text-align: center;
+    font-size: 250%;
+    margin-bottom: 2%;
+  }
+
+.pini{
+    font-family: "Happy";
+    font-size: 20px;
+}
+
+.p2ini{
+    font-family: "Happy";
+    font-size: 20px;
+}
+
+/*Cards materials*/
+.cards_materials{
+    .card{
+        background-color: #fee2c3;
+    }
+}
+
+/*Imagen inicial*/
+  @media screen and (max-width: 768px) {
+    .imgini img {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+  }
+
+  /*Sources*/
+.source-card {
+    border: 1px solid #e0e0e0; /* Subtle border */
+    border-left: 5px solid #007bff; /* Accent border on the left */
+    border-radius: .5rem;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,.05); /* Light shadow for depth */
+    transition: transform 0.2s ease-in-out;
+}
+
+.source-card:hover {
+    transform: translateY(-3px); /* Slight lift on hover */
+    box-shadow: 0 6px 12px rgba(0,0,0,.1);
+}
+
+.source-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+        
+.view-button {
+    background-color: #de983e;
+    border-color: #de983e;
+    color: white;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.view-button:hover {
+    background-color: #fee2c3;
+    border-color: #fee2c3;
+    color: white;
+}
+
+/*Team members*/
+.team-title {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: #172b4d; /* Dark Blue/Professional Color */
+        }
+        /* Style for the member card */
+        .member-card {
+            border: none;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            padding: 20px;
+            background-color: #ffffff;
+            height: 100%; /* Important for equal height in the grid */
+        }
+        .member-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+        /* Style for circular images */
+        .member-img {
+            width: 150px; /* Adjust size as needed */
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%; /* Makes the image circular */
+            border: 4px solid #007bff; /* Primary color border */
+            margin-bottom: 15px;
+        }
+        .member-name {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .member-role {
+            color: #007bff; /* Blue color for the role */
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+/*Innovation part*/
+.innovation-section {
+            background: linear-gradient(135deg, #1e5175 0%, #007bff 100%); /* Blue gradient background */
+            color: white;
+            padding: 60px 0; /* Generous padding */
+            margin: 40px 0; /* Space it out from content */
+            border-radius: 10px; /* Rounded corners for the entire section */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); /* Strong shadow for a 'floating' effect */
+            justify-self: center;
+        }
+        .innovation-section h2 {
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        .innovation-box {
+            background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white box for the text */
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 5px solid #ffc107; /* Yellow accent line */
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+        .innovation-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #ffc107; /* Yellow accent color */
+        }
+
+.team-page {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/Plano.png');
+}
+
+.inicio{
+    background-color: #80808057;
+}
+
+.material{
+    background-image: linear-gradient(rgba(164, 152, 152, 0.4), rgba(0, 0, 0, 0.4)), url('../img/luna.jpg');
+}
+
+.sources{
+    background-image: linear-gradient(rgba(255, 218, 145, 0.4), rgba(0, 0, 0, 0.4)), url('../img/sources.jpg');
+}
